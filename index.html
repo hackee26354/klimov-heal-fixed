@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Klimov Heal</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+
+<header class="header">
+    <div class="container nav">
+        <a href="index.html" class="logo">
+            <span class="logo-icon">KH</span>
+            <span>
+                Klimov Heal
+                <small>bioenergy arsenal</small>
+            </span>
+        </a>
+
+        <div class="nav-links">
+            <a href="index.html" data-link="home">Главная</a>
+            <a href="arsenal.html" data-link="arsenal">Арсенал</a>
+            <a href="method.html" data-link="method">Метод</a>
+            <a href="contact.html" data-link="contact">Запись</a>
+            <button class="theme-btn" id="themeBtn" type="button">Тема T</button>
+        </div>
+    </div>
+</header>
+
+<main>
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="show-item visible">
+                <span class="tag">арсенал Климова</span>
+                <h1>Klimov <span class="gold">Heal</span></h1>
+                <p class="lead">Состояние: <span class="type-line" id="typeText">Фокус</span></p>
+
+                <div class="actions">
+                    <a class="btn btn-main" href="arsenal.html">Открыть арсенал</a>
+                    <a class="btn" href="contact.html">Записаться</a>
+                    <button class="btn" type="button" data-modal data-title="Подсказка" data-text="T меняет тему, стрелки переключают шаги.">Подсказка</button>
+                </div>
+
+                <div class="counter">
+                    <div><b data-count="4">0</b><span class="muted">страницы</span></div>
+                    <div><b data-count="12">0</b><span class="muted">эффектов</span></div>
+                    <div><b data-count="100">0</b><span class="muted">адаптив</span></div>
+                </div>
+            </div>
+
+            <div class="panel scene show-item visible" data-move>
+                <div class="orb"></div>
+                <div class="float-card"><strong>Фокус</strong><span>точка</span></div>
+                <div class="float-card"><strong>Защита</strong><span>контур</span></div>
+                <div class="float-card"><strong>Ресурс</strong><span>возврат</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container grid-2">
+            <div class="card show-item" data-move>
+                <span class="tag">ритуал</span>
+                <h2>3 шага</h2>
+
+                <div class="steps">
+                    <button class="step active" type="button"><span>Скан</span><b>◐</b></button>
+                    <button class="step" type="button"><span>Фокус</span><b>✦</b></button>
+                    <button class="step" type="button"><span>Тишина</span><b>☽</b></button>
+                </div>
+
+                <div class="actions">
+                    <button class="btn btn-small" id="prevStep" type="button">←</button>
+                    <button class="btn btn-main btn-small" id="nextStep" type="button">→</button>
+                </div>
+            </div>
+
+            <div class="card show-item" data-move>
+                <span class="tag">стиль</span>
+                <h2>Меньше шума</h2>
+                <p class="muted">Плавные эффекты, тёмное стекло и золотой свет.</p>
+
+                <div class="actions">
+                    <a class="btn btn-main btn-small" href="method.html">Метод</a>
+                    <button class="btn btn-small" type="button" data-modal data-title="Klimov Heal" data-text="Минималистичный промо-сайт в эзотерическом стиле.">О бренде</button>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="container footer-inner">
+        <span>© 2026 Klimov Heal</span>
+        <span>Учебный сайт · HTML CSS JS</span>
+    </div>
+</footer>
+
+<div class="modal" id="modal">
+    <div class="modal-box">
+        <h3 id="modalTitle">Klimov Heal</h3>
+        <p class="muted" id="modalText">Описание</p>
+        <button class="btn btn-main" id="modalClose" type="button">Закрыть</button>
+    </div>
+</div>
+
+<button class="btn btn-main up" id="upBtn" type="button">↑</button>
+
+<script src="js/main.js"></script>
+</body>
+</html>

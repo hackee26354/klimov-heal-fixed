@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Арсенал — Klimov Heal</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="arsenal">
+
+<header class="header">
+    <div class="container nav">
+        <a href="index.html" class="logo">
+            <span class="logo-icon">KH</span>
+            <span>
+                Klimov Heal
+                <small>bioenergy arsenal</small>
+            </span>
+        </a>
+
+        <div class="nav-links">
+            <a href="index.html" data-link="home">Главная</a>
+            <a href="arsenal.html" data-link="arsenal">Арсенал</a>
+            <a href="method.html" data-link="method">Метод</a>
+            <a href="contact.html" data-link="contact">Запись</a>
+            <button class="theme-btn" id="themeBtn" type="button">Тема T</button>
+        </div>
+    </div>
+</header>
+
+<main>
+    <section class="page">
+        <div class="container">
+            <span class="tag">арсенал</span>
+            <h1>Выбери практику</h1>
+            <p class="lead">Фильтры работают мышью и клавишами 1–4.</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="filter-box show-item visible">
+                <button class="filter-btn active" data-filter="all" type="button">Все</button>
+                <button class="filter-btn" data-filter="focus" type="button">Фокус</button>
+                <button class="filter-btn" data-filter="protect" type="button">Защита</button>
+                <button class="filter-btn" data-filter="restore" type="button">Ресурс</button>
+            </div>
+
+            <div class="grid-3">
+                <article class="card show-item" data-category="focus" data-move>
+                    <div class="icon">◎</div>
+                    <h3>Точка</h3>
+                    <p class="muted">концентрация</p>
+                    <div class="progress"><span data-value="74"></span></div>
+                    <button class="btn btn-main btn-small" type="button" data-modal data-title="Точка" data-text="Практика одной задачи и спокойного внимания.">Запустить</button>
+                </article>
+
+                <article class="card show-item" data-category="protect" data-move>
+                    <div class="icon">◇</div>
+                    <h3>Контур</h3>
+                    <p class="muted">границы</p>
+                    <div class="progress"><span data-value="66"></span></div>
+                    <button class="btn btn-main btn-small" type="button" data-modal data-title="Контур" data-text="Мягкая визуализация личного пространства.">Запустить</button>
+                </article>
+
+                <article class="card show-item" data-category="restore" data-move>
+                    <div class="icon">☾</div>
+                    <h3>Луна</h3>
+                    <p class="muted">вечер</p>
+                    <div class="progress"><span data-value="90"></span></div>
+                    <button class="btn btn-main btn-small" type="button" data-modal data-title="Луна" data-text="Медленный выдох и завершение дня.">Запустить</button>
+                </article>
+
+                <article class="card show-item" data-category="focus" data-move>
+                    <div class="icon">✦</div>
+                    <h3>Вектор</h3>
+                    <p class="muted">цель</p>
+                    <div class="progress"><span data-value="82"></span></div>
+                    <button class="btn btn-main btn-small" type="button" data-modal data-title="Вектор" data-text="Выбрать одно главное действие.">Запустить</button>
+                </article>
+
+                <article class="card show-item" data-category="protect" data-move>
+                    <div class="icon">□</div>
+                    <h3>Фильтр</h3>
+                    <p class="muted">шум</p>
+                    <div class="progress"><span data-value="58"></span></div>
+                    <button class="btn btn-main btn-small" type="button" data-modal data-title="Фильтр" data-text="Отделить важное от лишнего.">Запустить</button>
+                </article>
+
+                <article class="card show-item" data-category="restore" data-move>
+                    <div class="icon">✺</div>
+                    <h3>Тепло</h3>
+                    <p class="muted">возврат</p>
+                    <div class="progress"><span data-value="94"></span></div>
+                    <button class="btn btn-main btn-small" type="button" data-modal data-title="Тепло" data-text="Спокойная пауза для восстановления.">Запустить</button>
+                </article>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="container footer-inner">
+        <span>© 2026 Klimov Heal</span>
+        <span>Учебный сайт · HTML CSS JS</span>
+    </div>
+</footer>
+
+<div class="modal" id="modal">
+    <div class="modal-box">
+        <h3 id="modalTitle">Klimov Heal</h3>
+        <p class="muted" id="modalText">Описание</p>
+        <button class="btn btn-main" id="modalClose" type="button">Закрыть</button>
+    </div>
+</div>
+
+<button class="btn btn-main up" id="upBtn" type="button">↑</button>
+
+<script src="js/main.js"></script>
+</body>
+</html>

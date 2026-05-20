@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Запись — Klimov Heal</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="contact">
+
+<header class="header">
+    <div class="container nav">
+        <a href="index.html" class="logo">
+            <span class="logo-icon">KH</span>
+            <span>
+                Klimov Heal
+                <small>bioenergy arsenal</small>
+            </span>
+        </a>
+
+        <div class="nav-links">
+            <a href="index.html" data-link="home">Главная</a>
+            <a href="arsenal.html" data-link="arsenal">Арсенал</a>
+            <a href="method.html" data-link="method">Метод</a>
+            <a href="contact.html" data-link="contact">Запись</a>
+            <button class="theme-btn" id="themeBtn" type="button">Тема T</button>
+        </div>
+    </div>
+</header>
+
+<main>
+    <section class="page">
+        <div class="container">
+            <span class="tag">запись</span>
+            <h1>Оставить заявку</h1>
+            <p class="lead">Клавиша C ставит курсор в имя.</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container grid-2">
+            <form class="card form show-item visible" id="form">
+                <label>
+                    Имя
+                    <input id="name" type="text" placeholder="Ваше имя">
+                </label>
+
+                <label>
+                    Email
+                    <input type="email" placeholder="mail@example.com">
+                </label>
+
+                <label>
+                    Направление
+                    <select>
+                        <option>Фокус</option>
+                        <option>Защита</option>
+                        <option>Восстановление</option>
+                    </select>
+                </label>
+
+                <label>
+                    Комментарий
+                    <textarea placeholder="Коротко о запросе"></textarea>
+                </label>
+
+                <button class="btn btn-main" type="submit">Отправить</button>
+                <div class="status" id="status"></div>
+            </form>
+
+            <div class="card show-item" data-move>
+                <span class="tag">контакт</span>
+                <h2>Klimov Heal</h2>
+
+                <div class="contact-line">
+                    <span>hello@klimov-heal.example</span>
+                    <button class="btn btn-small" id="copyBtn" type="button">Копировать</button>
+                </div>
+
+                <p class="note" id="copyNote"></p>
+
+                <div class="actions">
+                    <a class="btn btn-main btn-small" href="index.html">Главная</a>
+                    <button class="btn btn-small" type="button" data-modal data-title="Формат" data-text="Это демо-форма для учебного сайта.">Формат</button>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="container footer-inner">
+        <span>© 2026 Klimov Heal</span>
+        <span>Учебный сайт · HTML CSS JS</span>
+    </div>
+</footer>
+
+<div class="modal" id="modal">
+    <div class="modal-box">
+        <h3 id="modalTitle">Klimov Heal</h3>
+        <p class="muted" id="modalText">Описание</p>
+        <button class="btn btn-main" id="modalClose" type="button">Закрыть</button>
+    </div>
+</div>
+
+<button class="btn btn-main up" id="upBtn" type="button">↑</button>
+
+<script src="js/main.js"></script>
+</body>
+</html>

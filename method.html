@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Метод — Klimov Heal</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="method">
+
+<header class="header">
+    <div class="container nav">
+        <a href="index.html" class="logo">
+            <span class="logo-icon">KH</span>
+            <span>
+                Klimov Heal
+                <small>bioenergy arsenal</small>
+            </span>
+        </a>
+
+        <div class="nav-links">
+            <a href="index.html" data-link="home">Главная</a>
+            <a href="arsenal.html" data-link="arsenal">Арсенал</a>
+            <a href="method.html" data-link="method">Метод</a>
+            <a href="contact.html" data-link="contact">Запись</a>
+            <button class="theme-btn" id="themeBtn" type="button">Тема T</button>
+        </div>
+    </div>
+</header>
+
+<main>
+    <section class="page">
+        <div class="container">
+            <span class="tag">метод</span>
+            <h1>Скан → Фокус → Действие</h1>
+            <p class="lead">Работают кнопки и стрелки ↑ ↓.</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container grid-2">
+            <div class="card practice show-item visible" data-move>
+                <div>
+                    <div class="symbol" id="symbol">◐</div>
+                    <h2 id="methodTitle">Скан</h2>
+                    <p class="muted" id="methodText">заметить состояние</p>
+                </div>
+            </div>
+
+            <div class="card show-item" data-move>
+                <span class="tag">переключатель</span>
+                <h2>Практика</h2>
+
+                <div class="tabs">
+                    <button class="tab-btn active" data-tab="0" type="button">Скан</button>
+                    <button class="tab-btn" data-tab="1" type="button">Фокус</button>
+                    <button class="tab-btn" data-tab="2" type="button">Вечер</button>
+                </div>
+
+                <div class="actions">
+                    <button class="btn btn-small" id="prevMethod" type="button">↑</button>
+                    <button class="btn btn-main btn-small" id="nextMethod" type="button">↓</button>
+                    <a class="btn btn-small" href="arsenal.html">Арсенал</a>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="container footer-inner">
+        <span>© 2026 Klimov Heal</span>
+        <span>Учебный сайт · HTML CSS JS</span>
+    </div>
+</footer>
+
+<div class="modal" id="modal">
+    <div class="modal-box">
+        <h3 id="modalTitle">Klimov Heal</h3>
+        <p class="muted" id="modalText">Описание</p>
+        <button class="btn btn-main" id="modalClose" type="button">Закрыть</button>
+    </div>
+</div>
+
+<button class="btn btn-main up" id="upBtn" type="button">↑</button>
+
+<script src="js/main.js"></script>
+</body>
+</html>
